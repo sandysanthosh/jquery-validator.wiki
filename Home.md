@@ -1,6 +1,8 @@
 Welcome to the jquery-validator wiki!
 
 `
+* <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js">
+
 * $("p")-The element Selector
 
 $(document).ready(function(){
